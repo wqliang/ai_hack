@@ -1,0 +1,22 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.webank.weservice.test'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    maven {
+        allowInsecureProtocol = true
+        url "http://maven.weoa.com/nexus/content/groups/public/"
+    }
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+}
+
+test {
+    useJUnitPlatform()
+}
