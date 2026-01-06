@@ -1,5 +1,6 @@
 plugins {
     id 'java'
+    id 'checkstyle'
 }
 
 group = 'com.webank.weservice.test'
@@ -14,8 +15,10 @@ repositories {
 
 dependencies {
     implementation "cn.webank.webank-rocketmq:webank-rocketmq-client:4.3.35"
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'org.mockito:mockito-core:5.7.0'
 }
 
 test {

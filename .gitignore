@@ -45,5 +45,5 @@ bin/
 .claude
 
 ### sepckit ###
-.specify
-specs
+#.specify
+#specs
